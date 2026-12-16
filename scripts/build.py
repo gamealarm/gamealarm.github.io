@@ -62,6 +62,8 @@ def page(item, game):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css?v=5">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5321167952437987" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-5321167952437987">
 </head>
 <body>
 <header class="topbar">
@@ -96,7 +98,6 @@ def page(item, game):
 {facts}
       </dl>
     </section>{blog}
-    <div class="ad"><!-- 애드센스 승인 후 광고 코드를 넣는 자리 --></div>
     <div class="btns">
       <button type="button" class="btn btn-line" id="share">공유하기</button>
       {official}
@@ -104,7 +105,7 @@ def page(item, game):
     <p class="note">{note}요약은 공식 공지와 발표를 바탕으로 정리했어요. 정확한 내용은 공식 공지를 확인해 주세요.</p>
   </article>
 </main>
-<footer class="foot"><div class="wrap">게임알람 · 자세한 공략은 <a href="https://gamewiki.tistory.com/">게임위키 블로그</a></div></footer>
+<footer class="foot"><div class="wrap">게임알람 · 자세한 공략은 <a href="https://gamewiki.tistory.com/">게임위키 블로그</a><br><a href="../about.html">사이트 소개</a> · <a href="../privacy.html">개인정보처리방침</a></div></footer>
 <script>
 (function(){{
   var c=document.getElementById('copy');
@@ -137,7 +138,8 @@ def main():
         if name.endswith(".html") and name not in keep:
             os.remove(os.path.join(out, name))
     today = date.today().isoformat()
-    urls = [f"  <url><loc>{SITE}/</loc><lastmod>{today}</lastmod></url>"]
+    urls = [f"  <url><loc>{SITE}/</loc><lastmod>{today}</lastmod></url>",
+            f"  <url><loc>{SITE}/about.html</loc></url>"]
     for item in data["news"]:
         urls.append(f'  <url><loc>{SITE}/news/{item["id"]}.html</loc></url>')
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
