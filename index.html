@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>게임알람 - 하는 게임의 업데이트·점검·쿠폰 소식</title>
+<meta name="description" content="메이플스토리, 실버 팰리스, 명조, 팰월드, 패스 오브 엑자일 2 소식을 3줄 요약으로. 하는 게임만 골라서 업데이트·점검·쿠폰 코드를 받아보세요.">
+<meta property="og:title" content="게임알람 - 하는 게임 소식만 3줄 요약으로">
+<meta property="og:description" content="업데이트, 점검, 쿠폰 코드를 게임별로 골라 받아보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gamealarm.github.io/">
+<link rel="canonical" href="https://gamealarm.github.io/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="./">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+      게임알람
+    </a>
+    <a class="toplink" href="#feedtitle">내 소식</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>하는 게임만 골라두면<br>소식은 알아서 와요</h1>
+    <p>업데이트, 점검, 쿠폰을 3줄 요약으로 알려드려요. 가입은 필요 없어요.</p>
+  </section>
+
+  <section>
+    <h2 class="sec">게임 선택 <span id="count">0개</span></h2>
+    <div class="games" id="games"></div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">받을 알림</h2>
+    <div class="chips" id="types"></div>
+  </section>
+
+  <button type="button" class="cta" id="cta" disabled>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+    <span>게임을 골라주세요</span>
+  </button>
+  <p class="cta-note">고른 게임은 이 기기에만 저장돼요. 휴대폰 알림은 곧 열려요.</p>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <div class="feedhead">
+    <h2 id="feedtitle">전체 소식</h2>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="소식 종류"></nav>
+  <div class="feed" id="feed"><p class="empty">소식을 불러오는 중이에요…</p></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    게임알람은 공식 공지를 바탕으로 소식을 요약해요. 정확한 내용은 각 게임의 공식 공지를 확인해 주세요.<br>
+    자세한 공략은 <a href="https://gamewiki.tistory.com/">게임위키 블로그</a>에서 볼 수 있어요.
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
