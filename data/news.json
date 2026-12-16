@@ -5,35 +5,50 @@
       "name": "메이플스토리",
       "sub": "PC · 넥슨",
       "initial": "M",
-      "color": "#C25A0A"
+      "color": "#C25A0A",
+      "image": "https://i.ytimg.com/vi/c007WfNpeUw/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=c007WfNpeUw",
+      "credit": "메이플스토리 공식 채널"
     },
     {
       "id": "silver",
       "name": "실버 팰리스",
       "sub": "모바일 · PC",
       "initial": "S",
-      "color": "#6655E0"
+      "color": "#6655E0",
+      "image": "https://i.ytimg.com/vi/A_kHc4l5gwU/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=A_kHc4l5gwU",
+      "credit": "실버 팰리스 공식 채널"
     },
     {
       "id": "wuwa",
       "name": "명조",
       "sub": "모바일 · PC",
       "initial": "명",
-      "color": "#137A70"
+      "color": "#137A70",
+      "image": "https://i.ytimg.com/vi/lhfmkjzVQ-4/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=lhfmkjzVQ-4",
+      "credit": "명조:워더링 웨이브 공식 채널"
     },
     {
       "id": "pal",
       "name": "팰월드",
       "sub": "PC · 콘솔",
       "initial": "P",
-      "color": "#1F78C8"
+      "color": "#1F78C8",
+      "image": "https://i.ytimg.com/vi/3VTO804zopM/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=3VTO804zopM",
+      "credit": "Pocketpair Palworld 공식 채널"
     },
     {
       "id": "sena",
       "name": "세븐나이츠 리버스",
       "sub": "모바일 · PC",
       "initial": "7",
-      "color": "#946C00"
+      "color": "#946C00",
+      "image": "https://i.ytimg.com/vi/PCjSfw85xQM/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=PCjSfw85xQM",
+      "credit": "세븐나이츠 리버스 공식 채널"
     }
   ],
   "types": [

@@ -53,8 +53,12 @@
         type: 'button', class: 'game', 'aria-pressed': state.games[g.id] ? 'true' : 'false',
         onclick: function () { state.games[g.id] = !state.games[g.id]; save(); renderAll(); }
       }, [
-        el('span', { class: 'gicon', style: 'background:' + g.color, 'aria-hidden': 'true', text: g.initial }),
-        el('span', null, [el('span', { class: 'gname', text: g.name }), el('span', { class: 'gsub', text: g.sub })])
+        el('img', { class: 'gimg', src: g.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' }),
+        el('span', { class: 'gbody' }, [
+          el('span', { class: 'gname', text: g.name }),
+          el('span', { class: 'gsub', text: g.sub })
+        ]),
+        el('span', { class: 'gcheck', 'aria-hidden': 'true', text: '✓' })
       ]));
     });
     document.getElementById('count').textContent = pickedCount() + '개';
@@ -118,6 +122,13 @@
     var n = pickedCount();
     var one = gameTab !== 'all' ? gameById(gameTab) : null;
     document.getElementById('feedtitle').textContent = one ? one.name + ' 소식' : (n ? '내 소식' : '전체 소식');
+    var banner = document.getElementById('banner');
+    banner.innerHTML = '';
+    banner.hidden = !one;
+    if (one) {
+      banner.appendChild(el('img', { src: one.image, alt: one.name + ' 대표 이미지', referrerpolicy: 'no-referrer' }));
+      banner.appendChild(el('a', { class: 'credit', href: one.video, rel: 'noopener', target: '_blank', text: '이미지: ' + one.credit + ' 영상' }));
+    }
     var list = data.news.filter(function (it) {
       if (one && it.game !== one.id) return false;
       if (!one && n && !state.games[it.game]) return false;

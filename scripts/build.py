@@ -54,6 +54,7 @@ def page(item, game):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
+<meta property="og:image" content="{e(game["image"])}">
 <meta property="og:url" content="{SITE}/news/{item["id"]}.html">
 <link rel="canonical" href="{SITE}/news/{item["id"]}.html">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
@@ -81,7 +82,8 @@ def page(item, game):
       <span class="badge {BADGE[item["type"]]}">{TYPE_LABEL[item["type"]]}</span>
       <span class="date">{fmt_date(item["date"])}</span>
     </div>
-    <h1>{e(item["title"])}</h1>{coupon}
+    <h1>{e(item["title"])}</h1>
+    <figure class="hero-img"><img src="{e(game["image"])}" alt="{e(game["name"])} 대표 이미지" referrerpolicy="no-referrer"><a class="credit" href="{e(game["video"])}" rel="noopener" target="_blank">이미지: {e(game["credit"])} 영상</a></figure>{coupon}
     <section class="sum" aria-labelledby="sum">
       <h2 id="sum">3줄 요약</h2>
       <ol>
