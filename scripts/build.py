@@ -40,7 +40,7 @@ def page(item, game):
     if item.get("official"):
         official = f'<a class="btn btn-dark" href="{e(item["official"])}">공식 공지 보기</a>'
     else:
-        official = '<a class="btn btn-dark" href="../">다른 소식 보기</a>'
+        official = f'<a class="btn btn-dark" href="../?game={item["game"]}#feedtitle">다른 소식 보기</a>'
     note = e(item.get("note", "")) + (" " if item.get("note") else "")
     desc = e(item["summary"])
     title = e(f'{game["name"]} {item["title"]}')
@@ -73,7 +73,7 @@ def page(item, game):
   </div>
 </header>
 <main class="wrap">
-  <a class="back" href="../#feedtitle">‹ 소식 목록</a>
+  <a class="back" href="../?game={item["game"]}#feedtitle">‹ {e(game["name"])} 소식 목록</a>
   <article class="art">
     <div class="meta">
       <span class="gicon" style="width:28px;height:28px;border-radius:8px;background:{game["color"]}" aria-hidden="true">{e(game["initial"])}</span>

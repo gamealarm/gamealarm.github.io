@@ -4,6 +4,7 @@
   var data = null;
   var state = load();
   var tab = 'all';
+  var gameTab = (new URLSearchParams(location.search)).get('game') || 'all';
 
   function load() {
     try {
@@ -84,13 +85,42 @@
       }));
     });
   }
+  function feedGames() {
+    var n = pickedCount();
+    return data.games.filter(function (g) { return !n || state.games[g.id] || g.id === gameTab; });
+  }
+  function renderGameTabs() {
+    var box = document.getElementById('gametabs');
+    box.innerHTML = '';
+    var gs = feedGames();
+    if (gameTab !== 'all' && !gs.some(function (g) { return g.id === gameTab; })) gameTab = 'all';
+    var opts = [{ id: 'all', name: pickedCount() ? '내 게임 전체' : '모든 게임' }].concat(gs);
+    opts.forEach(function (g) {
+      var on = gameTab === g.id;
+      box.appendChild(el('button', {
+        type: 'button', class: 'gtab', 'aria-pressed': on ? 'true' : 'false',
+        onclick: function () {
+          gameTab = g.id;
+          var u = new URL(location.href);
+          if (g.id === 'all') u.searchParams.delete('game'); else u.searchParams.set('game', g.id);
+          history.replaceState(null, '', u);
+          renderGameTabs(); renderFeed();
+        }
+      }, [
+        g.color ? el('span', { class: 'dot', style: 'background:' + g.color, 'aria-hidden': 'true' }) : null,
+        el('span', { text: g.name })
+      ]));
+    });
+  }
   function renderFeed() {
     var box = document.getElementById('feed');
     box.innerHTML = '';
     var n = pickedCount();
-    document.getElementById('feedtitle').textContent = n ? '내 소식' : '전체 소식';
+    var one = gameTab !== 'all' ? gameById(gameTab) : null;
+    document.getElementById('feedtitle').textContent = one ? one.name + ' 소식' : (n ? '내 소식' : '전체 소식');
     var list = data.news.filter(function (it) {
-      if (n && !state.games[it.game]) return false;
+      if (one && it.game !== one.id) return false;
+      if (!one && n && !state.games[it.game]) return false;
       if (tab !== 'all' && it.type !== tab) return false;
       return true;
     }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
@@ -124,7 +154,7 @@
       ]));
     });
   }
-  function renderAll() { renderGames(); renderTypes(); renderCta(); renderFeed(); }
+  function renderAll() { renderGames(); renderTypes(); renderCta(); renderGameTabs(); renderFeed(); }
 
   document.getElementById('cta').addEventListener('click', function () {
     state.saved = true; save();
