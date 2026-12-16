@@ -1,6 +1,46 @@
 {
   "games": [
     {
+      "id": "lol",
+      "name": "리그 오브 레전드",
+      "sub": "PC · 라이엇",
+      "initial": "L",
+      "color": "#1F5FA8",
+      "image": "https://i.ytimg.com/vi/e3D7Fj1PsWk/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=e3D7Fj1PsWk",
+      "credit": "League of Legends 공식 채널"
+    },
+    {
+      "id": "fconline",
+      "name": "FC 온라인",
+      "sub": "PC · 넥슨",
+      "initial": "FC",
+      "color": "#0E7A4E",
+      "image": "https://i.ytimg.com/vi/p-z8kaCSMkI/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=p-z8kaCSMkI",
+      "credit": "EA SPORTS FC 온라인 공식 채널"
+    },
+    {
+      "id": "pubg",
+      "name": "배틀그라운드",
+      "sub": "PC · 크래프톤",
+      "initial": "PG",
+      "color": "#8A5A00",
+      "image": "https://i.ytimg.com/vi/ImXH-HsOOMo/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=ImXH-HsOOMo",
+      "credit": "배틀그라운드 Korea 공식 채널"
+    },
+    {
+      "id": "valorant",
+      "name": "발로란트",
+      "sub": "PC · 라이엇",
+      "initial": "V",
+      "color": "#C2303F",
+      "image": "https://i.ytimg.com/vi/nH-auHU0TKM/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=nH-auHU0TKM",
+      "credit": "발로란트 공식 채널"
+    },
+    {
       "id": "maple",
       "name": "메이플스토리",
       "sub": "PC · 넥슨",
@@ -9,6 +49,56 @@
       "image": "https://i.ytimg.com/vi/c007WfNpeUw/maxresdefault.jpg",
       "video": "https://www.youtube.com/watch?v=c007WfNpeUw",
       "credit": "메이플스토리 공식 채널"
+    },
+    {
+      "id": "lineage",
+      "name": "리니지",
+      "sub": "PC · 엔씨소프트",
+      "initial": "리",
+      "color": "#5A4A3A",
+      "image": "https://i.ytimg.com/vi/KMVDK5dFVho/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=KMVDK5dFVho",
+      "credit": "NC Official 채널"
+    },
+    {
+      "id": "sudden",
+      "name": "서든어택",
+      "sub": "PC · 넥슨",
+      "initial": "SA",
+      "color": "#3E5568",
+      "image": "https://i.ytimg.com/vi/vOkVpJWDxxo/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=vOkVpJWDxxo",
+      "credit": "서든어택 공식 채널"
+    },
+    {
+      "id": "overwatch",
+      "name": "오버워치 2",
+      "sub": "PC · 블리자드",
+      "initial": "OW",
+      "color": "#C2570C",
+      "image": "https://i.ytimg.com/vi/m_o0MpnD7oQ/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=m_o0MpnD7oQ",
+      "credit": "오버워치 공식 채널"
+    },
+    {
+      "id": "lostark",
+      "name": "로스트아크",
+      "sub": "PC · 스마일게이트",
+      "initial": "LA",
+      "color": "#7A3B8F",
+      "image": "https://i.ytimg.com/vi/ee_1DV9BSTk/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=ee_1DV9BSTk",
+      "credit": "로스트아크 공식 채널"
+    },
+    {
+      "id": "aion2",
+      "name": "아이온2",
+      "sub": "PC · 모바일 · 엔씨소프트",
+      "initial": "A2",
+      "color": "#2B6CB0",
+      "image": "https://i.ytimg.com/vi/UvpL7QY0gFk/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=UvpL7QY0gFk",
+      "credit": "AION2 공식 채널"
     },
     {
       "id": "silver",
@@ -31,16 +121,6 @@
       "credit": "명조:워더링 웨이브 공식 채널"
     },
     {
-      "id": "pal",
-      "name": "팰월드",
-      "sub": "PC · 콘솔",
-      "initial": "P",
-      "color": "#1F78C8",
-      "image": "https://i.ytimg.com/vi/3VTO804zopM/maxresdefault.jpg",
-      "video": "https://www.youtube.com/watch?v=3VTO804zopM",
-      "credit": "Pocketpair Palworld 공식 채널"
-    },
-    {
       "id": "sena",
       "name": "세븐나이츠 리버스",
       "sub": "모바일 · PC",
@@ -49,6 +129,16 @@
       "image": "https://i.ytimg.com/vi/PCjSfw85xQM/maxresdefault.jpg",
       "video": "https://www.youtube.com/watch?v=PCjSfw85xQM",
       "credit": "세븐나이츠 리버스 공식 채널"
+    },
+    {
+      "id": "pal",
+      "name": "팰월드",
+      "sub": "PC · 콘솔",
+      "initial": "P",
+      "color": "#1F78C8",
+      "image": "https://i.ytimg.com/vi/3VTO804zopM/maxresdefault.jpg",
+      "video": "https://www.youtube.com/watch?v=3VTO804zopM",
+      "credit": "Pocketpair Palworld 공식 채널"
     }
   ],
   "types": [
