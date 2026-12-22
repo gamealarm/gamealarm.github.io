@@ -287,7 +287,8 @@
         ]
       ],
       "official": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
-      "note": "12월 16일 업데이트 노트 기준이에요."
+      "note": "12월 16일 업데이트 노트 기준이에요.",
+      "blog": "https://gamewiki.tistory.com/32"
     },
     {
       "id": "overwatch-year-end-lootbox-2026",
@@ -718,7 +719,8 @@
         ]
       ],
       "official": "https://lostark.game.onstove.com/News/Notice/Views/13626",
-      "note": "12월 22일 공지 기준이에요. 홈페이지 쿠폰 안내의 날짜는 12월 23일 점검이 끝나면 바뀌어요."
+      "note": "12월 22일 공지 기준이에요. 홈페이지 쿠폰 안내의 날짜는 12월 23일 점검이 끝나면 바뀌어요.",
+      "blog": "https://gamewiki.tistory.com/28"
     },
     {
       "id": "aion2-maint-1223",
@@ -747,7 +749,8 @@
         ]
       ],
       "official": "https://aion2.plaync.com/ko-kr/board/notice/list",
-      "note": "12월 22일 점검 공지 기준이에요. 업데이트 내용은 점검 뒤 업데이트 노트에서 확인하세요."
+      "note": "12월 22일 점검 공지 기준이에요. 업데이트 내용은 점검 뒤 업데이트 노트에서 확인하세요.",
+      "blog": "https://gamewiki.tistory.com/32"
     },
     {
       "id": "aion2-coupon-christmas-2026",
@@ -777,7 +780,8 @@
         ]
       ],
       "official": "https://aion2.plaync.com/ko-kr/board/notice/list",
-      "note": "공식 공지 '2026 크리스마스 및 신년 기념 쿠폰 안내'(12월 15일) 기준이에요."
+      "note": "공식 공지 '2026 크리스마스 및 신년 기념 쿠폰 안내'(12월 15일) 기준이에요.",
+      "blog": "https://gamewiki.tistory.com/33"
     },
     {
       "id": "aion2-coupon-1st-anniversary",
@@ -807,7 +811,8 @@
         ]
       ],
       "official": "https://aion2.plaync.com/ko-kr/board/notice/list",
-      "note": "공식 공지 'AION2 1주년 기념 축제 쿠폰 안내' 기준이에요."
+      "note": "공식 공지 'AION2 1주년 기념 축제 쿠폰 안내' 기준이에요.",
+      "blog": "https://gamewiki.tistory.com/33"
     }
   ]
 }
