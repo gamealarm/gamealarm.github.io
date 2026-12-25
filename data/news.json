@@ -191,7 +191,8 @@
         ]
       ],
       "official": "https://lostark.game.onstove.com/News/Notice/Views/13633",
-      "note": "디렉터의 편지(13633)와 임시 점검 완료 안내(13634) 기준이에요. '다음 주'·'1월 6일' 항목은 예정이라 적용 때 달라질 수 있어요. 크리스마스 선물은 페이토·페르마타·페스티아의 마래바바 NPC에게서 받아요."
+      "note": "디렉터의 편지(13633)와 임시 점검 완료 안내(13634) 기준이에요. '다음 주'·'1월 6일' 항목은 예정이라 적용 때 달라질 수 있어요. 크리스마스 선물은 페이토·페르마타·페스티아의 마래바바 NPC에게서 받아요.",
+      "blog": "https://gamewiki.tistory.com/51"
     },
     {
       "id": "aion2-update-1223",
@@ -225,7 +226,7 @@
       ],
       "official": "https://aion2.plaync.com/ko-kr/board/update/list",
       "note": "공식 '12/23(수) 업데이트 노트'(12/23 10:30 수정) 기준이에요. 서버 리매칭으로 쓰지 않은 '심연의 열쇠'는 삭제됐어요.",
-      "blog": "https://gamewiki.tistory.com/32"
+      "blog": "https://gamewiki.tistory.com/52"
     },
     {
       "id": "fconline-mileage-reset-1231",
@@ -281,7 +282,8 @@
           "어빌리티 명성치·주문의 흔적 강화 비용 50%"
         ]
       ],
-      "official": "https://maplestory.nexon.com/News/Event/1453"
+      "official": "https://maplestory.nexon.com/News/Event/1453",
+      "blog": "https://gamewiki.tistory.com/46"
     },
     {
       "id": "lostark-part2-events-1223",
@@ -319,7 +321,7 @@
       ],
       "official": "https://lostark.game.onstove.com/News/Notice/Views/13623",
       "note": "12월 23일 업데이트 내역 공지 기준이에요. 이벤트 상점 교환 목록은 공지 원문에서 확인하세요.",
-      "blog": "https://gamewiki.tistory.com/28"
+      "blog": "https://gamewiki.tistory.com/35"
     },
     {
       "id": "fconline-xmas-mobile-weekend-login",
@@ -444,7 +446,8 @@
         ]
       ],
       "official": "https://fconline.nexon.com/news/notice/view?n4articlesn=6438",
-      "note": "점검 공지 기준이에요. 이벤트별 보상 상세는 점검 뒤 이벤트 페이지에서 확인하세요."
+      "note": "점검 공지 기준이에요. 이벤트별 보상 상세는 점검 뒤 이벤트 페이지에서 확인하세요.",
+      "blog": "https://gamewiki.tistory.com/50"
     },
     {
       "id": "lostark-winter-showcase-2026",
